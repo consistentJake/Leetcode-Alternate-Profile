@@ -1,3 +1,5 @@
+This project uses the [Delivery Hero Recommendation Dataset](https://github.com/deliveryhero/dh-reco-dataset) — a food delivery dataset for building and evaluating recommendation systems.
+
 # LeetCode Helper Scripts
 
 A collection of Tampermonkey scripts designed to enhance your LeetCode problem-solving workflow by automating problem management and tracking your progress.
